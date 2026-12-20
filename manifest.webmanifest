@@ -1,0 +1,9 @@
+{
+  "name": "SKATE PHONE",
+  "short_name": "Skate Phone",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#101827",
+  "theme_color": "#101827",
+  "description": "Juego experimental de skate controlado por sensores."
+}
