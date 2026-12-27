@@ -42,7 +42,7 @@ window.launch=m=>{mode=m;earned=0;score=0;$('gameView').classList.add('active');
 window.quit=()=>{active=false;cancelAnimationFrame(raf);$('gameView').classList.remove('active');render()};
 function begin(){earned=0;score=0;time=0;active=true;last=performance.now();$('overlay').style.display='none';$('runCoins').textContent='0';resize();if(mode==='dodge'){player={lane:1,y:0};entities=[];for(let i=0;i<7;i++)entities.push({x:Math.random()*c.clientWidth,y:-i*150-80,lane:Math.floor(Math.random()*3),type:Math.random()<.72?'rock':'coin',done:false})}
 if(mode==='target'){entities=[];for(let i=0;i<7;i++)entities.push(newTarget());time=25}
-if(mode==='memory'){let vals=['🍉','🚀','🐸','🎸','⚽','👾'];mem=[...vals,...vals].sort(()=>Math.random()-.5).map((v,i)=>({v,i,open:false,done:false}));first=null;lock=false;turns=0;matched=0;active=false;drawMemory();return}
+if(mode==='memory'){let vals=['🍉','🚀','🐸','🎸','⚽','👾'];mem=[...vals,...vals].sort(()=>Math.random()-.5).map((v,i)=>({v,i,open:false,done:false}));first=null;lock=false;turns=0;matched=0;active=true;drawMemory();return}
 if(mode==='orbit'){player={x:c.clientWidth/2,y:c.clientHeight*.75,r:13};entities=[];for(let i=0;i<6;i++)entities.push({x:Math.random()*c.clientWidth,y:-Math.random()*c.clientHeight,r:12+Math.random()*13,vy:150+Math.random()*100,star:Math.random()<.2})}
 raf=requestAnimationFrame(loop)}
 window.begin=begin;
