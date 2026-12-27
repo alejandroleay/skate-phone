@@ -1,7 +1,12 @@
-# NEON RUSH
-Juego arcade para móvil. Arrastra el dedo para mover la nave, esquiva bloques, recoge núcleos y usa poderes. El récord se guarda en el dispositivo.
+# ARCADE GARAGE
 
-## Instalar en iPhone/iPad
-Abre la web publicada en Safari → Compartir → Añadir a pantalla de inicio. La PWA requiere HTTPS y carga una vez antes de funcionar sin conexión.
+## NEON RUSH
+Juego arcade de supervivencia para móvil.
 
-Despliegue mediante GitHub Actions.
+## RACING LEGENDS
+Juego de carreras arcade con cámara trasera, 3 circuitos, 12 rivales, vueltas, cronómetro y controles táctiles.
+
+- Jugar: https://alejandroleay.github.io/skate-phone/racing/
+- Instalar: abrir el juego en Safari → Compartir → Añadir a pantalla de inicio.
+
+La PWA requiere HTTPS y cargar una vez antes de funcionar sin conexión. Despliegue mediante GitHub Actions.
