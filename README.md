@@ -3,3 +3,5 @@ Juego arcade para móvil. Arrastra el dedo para mover la nave, esquiva bloques, 
 
 ## Instalar en iPhone/iPad
 Abre la web publicada en Safari → Compartir → Añadir a pantalla de inicio. La PWA requiere HTTPS y carga una vez antes de funcionar sin conexión.
+
+Despliegue mediante GitHub Actions.
