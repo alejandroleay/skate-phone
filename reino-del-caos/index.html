@@ -38,6 +38,19 @@ fountain(4,3);
 for(let x of [-12,-6,0,6,12,18,24]){lamp(x,-3);lamp(x,11)}
 for(let i=0;i<18;i++){let x=(Math.random()-.5)*78,z=(Math.random()-.5)*78;if(Math.abs(x)>30||Math.abs(z)>30)mountain(x,z,4+Math.random()*7, i%2?0x789b78:0x91a78b)}
 cloud(-15,15,-8,1.6);cloud(4,18,-17,1.9);cloud(25,14,3,1.5);
+function walkway(x,z,w,d,material){let g=box(w,.09,d,M(material),x,.065,z);return g}
+function plaza(x,z,r,material){let g=obj(new THREE.CylinderGeometry(r,r,.16,40),M(material),x,.09,z);return g}
+function bench(x,z,rot=0){let g=new THREE.Group();g.position.set(x,.0,z);g.rotation.y=rot;box(1.5,.16,.42,M(0x9a6039),0,.55,0,g);for(let q of [-.55,.55])box(.12,.5,.12,M(0x59402d),q,.28,0,g);scene.add(g)}
+function stall(x,z,cloth){let g=new THREE.Group();g.position.set(x,0,z);for(let a of [-.8,.8])for(let b of [-.55,.55])box(.09,1.6,.09,M(0x76502f),a,.8,b,g);box(2,.12,1.5,M(0x9b653c),0,1.25,0,g);let canopy=box(2.2,.18,1.7,M(cloth),0,1.75,0,g);canopy.rotation.z=.025;box(1.5,.55,.08,M(0x80502e),0,.55,.8,g);scene.add(g)}
+function flowerbed(x,z,color){let g=new THREE.Group();g.position.set(x,0,z);box(2,.18,1.1,M(0x76502e),0,.14,0,g);for(let i=0;i<7;i++){let a=(i/7)*Math.PI*2;ball(.12,M(color),Math.cos(a)*.65,.42,Math.sin(a)*.32,g);box(.07,.28,.07,leaf,Math.cos(a)*.65,.27,Math.sin(a)*.32,g)}scene.add(g)}
+// Plazas, sidewalks and recognizable public spaces for both kingdoms.
+plaza(-4,5,5.2,0xd9c6e6);plaza(18,5,5.2,0xe6c48c);
+walkway(-4,-2,2.1,13,0xc9b6d7);walkway(18,-2,2.1,13,0xd7b477);
+walkway(5,5,18,1.8,0xc6b3d1);walkway(8,5,12,1.8,0xd9b77e);
+bench(-7,2,.2);bench(-1,2,-.2);bench(15,2,.2);bench(21,2,-.2);
+flowerbed(-8,7,0xf2a6dc);flowerbed(0,7,0xf2a6dc);flowerbed(14,7,0xffd35a);flowerbed(22,7,0xffd35a);
+stall(-10,-3,0xa74ac3);stall(15,-3,0xd69a43);stall(20,-3,0xd69a43);
+
 
 const people=[];for(let i=0;i<14;i++)people.push(eggplant(-8+Math.random()*17,-1+Math.random()*8));for(let i=0;i<9;i++)people.push(marraqueta(14+Math.random()*6,-1+Math.random()*7));
 const gusto=president(),miguelito=king();
